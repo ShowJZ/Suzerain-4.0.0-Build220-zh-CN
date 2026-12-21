@@ -11,7 +11,7 @@ from reader import check, old_translations, TAG, sha
 
 ROOT = Path(__file__).resolve().parent
 TABLE = ROOT / "zh.json.gz"
-DIGEST = "865f468b1cfb17aafeff6cf7d3653f4590f2fb772bfab6609058111bff1d2053"
+DIGEST = "126e3be15aba191a94d929b8148eaa516736a38705625349a463c2fa07b1663e"
 
 def load_table():
     check(sha(TABLE) == DIGEST, "中文对照表已变化或下载不完整。")
